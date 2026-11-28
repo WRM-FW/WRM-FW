@@ -93,6 +93,7 @@
 ## 🌐 联系我
 
 [![GitHub](https://img.shields.io/badge/GitHub-WRM--FW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WRM-FW)
+[![Email](https://img.shields.io/badge/Email-3391792088%40qq.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:3391792088@qq.com)
 [![Muse Hub](https://img.shields.io/badge/Muse_Hub-musecode.pages.dev-2ea043?style=for-the-badge&logo=cloudflare&logoColor=white)](https://musecode.pages.dev/)
 [![Gridfall](https://img.shields.io/badge/Gridfall-play--gridfall.pages.dev-f1c40f?style=for-the-badge&logo=githubpages&logoColor=black)](https://play-gridfall.pages.dev/)
 
