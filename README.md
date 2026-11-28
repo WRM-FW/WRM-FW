@@ -77,7 +77,6 @@
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/)
 [![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)](https://www.apple.com/ios/)
 
-🔗 设备：[iPhone](https://www.apple.com/iphone/) · [iPad](https://www.apple.com/ipad/) · Redmi G Pro 2024 · [树莓派](https://www.raspberrypi.com/)
 
 ---
 
