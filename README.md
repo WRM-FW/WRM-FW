@@ -1,26 +1,25 @@
 # WRM-FW
 
-> “The best tools are the ones you build yourself.”  
-> 最好的工具，永远是自己造的那把。
+> “The best tools are the ones you build yourself.”
 
 Builder · Developer · Open Source
 
-喜欢把想法变成可用的工具，也喜欢研究技术背后的原理。
+Turning ideas into useful tools and exploring the principles behind technology.
 
 ### Interests
 
 F1 · Psychology · Sociology · Photography
 
-支持 Mercedes-AMG Petronas；关注心理学与社会科学；偏好街头、风光及人文纪实摄影。
+A supporter of Mercedes-AMG Petronas, with an interest in the social sciences and street, landscape, and documentary photography.
 
 ### Projects
 
 | Project | Description |
 | --- | --- |
-| [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | 浏览器游戏集合，包含棋类、益智与休闲玩法。 |
-| [Voca](https://github.com/WRM-FW/voca) | 离线英语词汇学习工具，支持艾宾浩斯复习与自定义计划。 |
-| [distill-skills](https://github.com/WRM-FW/distill-skills) | 从书籍、课程与专业资料中整理和构建 Agent Skills。 |
-| [muse-invite-hub](https://github.com/WRM-FW/muse-invite-hub) · [Live](https://musecode.pages.dev/) | Muse 邀请码互助站。 |
+| [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A collection of browser-based board, puzzle, and casual games. |
+| [Voca](https://github.com/WRM-FW/voca) | An offline vocabulary learning app with spaced repetition and customizable study plans. |
+| [distill-skills](https://github.com/WRM-FW/distill-skills) | A collection of Agent Skills distilled from books, courses, and professional resources. |
+| [muse-invite-hub](https://github.com/WRM-FW/muse-invite-hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing Muse invitation codes. |
 
 ### Open Source
 
@@ -33,4 +32,4 @@ Python · JavaScript · C · HTML · CSS · Supabase · Git · Cloudflare
 
 ### Links
 
-[Repositories](https://github.com/WRM-FW?tab=repositories) · [Stars](https://github.com/WRM-FW?tab=stars) · [Email](mailto:3391792088@qq.com)
+[Repositories](https://github.com/WRM-FW?tab=repositories) · [Starred Repositories](https://github.com/WRM-FW?tab=stars) · [Email](mailto:3391792088@qq.com)
