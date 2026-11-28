@@ -93,4 +93,4 @@
 [![Muse Hub](https://img.shields.io/badge/Muse_Hub-musecode.pages.dev-2ea043?style=for-the-badge&logo=cloudflare&logoColor=white)](https://musecode.pages.dev/)
 [![Gridfall](https://img.shields.io/badge/Gridfall-play--gridfall.pages.dev-f1c40f?style=for-the-badge&logo=githubpages&logoColor=black)](https://play-gridfall.pages.dev/)
 
-觉得哪个项目好用，欢迎 ⭐ [Star](https://github.com/WRM-FW?tab=repositories)；有想法或踩了坑，请开 [Issue](https://github.com/WRM-FW)
+觉得项目不错，欢迎 ⭐ [Star](https://github.com/WRM-FW?tab=repositories) 支持；有反馈或新想法，欢迎开 [Issue](https://github.com/WRM-FW) 或提 [PR](https://github.com/pulls)。
