@@ -75,6 +75,18 @@
 
 ---
 
+## 🤖 常用模型与工具
+
+**🧠 模型**
+
+- 🔗 [DeepSeek](https://github.com/deepseek-ai/DeepSeek-V3) · [Qwen](https://github.com/QwenLM/Qwen3) · [Gemini](https://github.com/google-gemini/gemini-cli)
+
+**🛠️ 工具 / Agents**
+
+- 🔗 [Codex](https://github.com/openai/codex) · [Claude Code](https://github.com/anthropics/claude-code) · Qoder · [Antigravity](https://github.com/google-antigravity/antigravity-cli) · Muse · [Agents Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) · [LobeHub](https://github.com/lobehub/lobehub)
+
+---
+
 ## 🧭 当前方向
 
 - 📱 **Voca 移动版** —— Windows 版暂停在 v1.1.2，全力做 Android v1.2.0：五标签、拼写页、6 套主题、统一玻璃材质
