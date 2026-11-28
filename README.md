@@ -20,8 +20,6 @@
 ## 🌌 关于我
 
 - 🧠 **系统化思考者** —— 逻辑严谨、结构导向，喜欢把复杂问题拆成可落地的系统
-- 💻 **软件折腾家** —— [Python](https://www.python.org/) · [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) · [C](https://en.cppreference.com/w/c) · [HTML/CSS](https://developer.mozilla.org/docs/Web)，原生 [ES Modules](https://developer.mozilla.org/docs/Web/JavaScript/Guide/Modules) / [SPA](https://developer.mozilla.org/docs/Glossary/SPA) / [localStorage](https://developer.mozilla.org/docs/Web/API/Window/localStorage) 模拟数据层
-- 🔌 **硬件底子** —— [74LS TTL](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic) 门、编/译码器、锁存器、[555 定时器](https://en.wikipedia.org/wiki/555_timer_IC)
 - ☁️ **部署常用** —— [Supabase](https://supabase.com/) · [GitHub Pages](https://pages.github.com/) · [Cloudflare Pages](https://pages.cloudflare.com/) · [Git](https://git-scm.com/) · [PowerShell 7](https://learn.microsoft.com/powershell/)
 - 🏎️ **[F1](https://www.formula1.com/) 长期深度兴趣** —— 支持 [Mercedes-AMG Petronas](https://www.mercedesamgf1.com/)，关注 [Lewis Hamilton](https://www.formula1.com/en/drivers/lewis-hamilton) 与 [Kimi Antonelli](https://www.formula1.com/en/drivers/kimi-antonelli)，看遥测、策略与积分
 - 🧠 **自学 [心理学](https://en.wikipedia.org/wiki/Psychology)** —— 阅读偏心理学 / 社会学 / 人类学；📸 摄影偏街头 / 风光与人文纪录，修图用 [Lightroom Classic](https://www.adobe.com/products/photoshop-lightroom-classic.html) / [Photoshop](https://www.adobe.com/products/photoshop.html)
@@ -93,38 +91,7 @@
 
 ---
 
-## 📊 GitHub 总结
 
-<div align="center">
-
-[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WRM-FW&theme=tokyonight)](https://github.com/WRM-FW)
-[![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WRM-FW&theme=tokyonight&utcOffset=8)](https://github.com/WRM-FW)
-
-[![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WRM-FW&theme=tokyonight)](https://github.com/WRM-FW)
-[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WRM-FW&theme=tokyonight)](https://github.com/WRM-FW)
-
-[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WRM-FW&theme=tokyonight)](https://github.com/WRM-FW)
-
-</div>
-
----
-
-## 😁 彩蛋
-
-```c
-// daily workflow
-while (1) {
-    learn();       // new tech, new ideas
-    if (idea) code();  // Voca / Gridfall / Skills
-    watchF1();     // Mercedes, Hamilton & Antonelli
-    git_push();
-}
-// Think in systems, build in code
-```
-
-用系统思考，用代码落地 —— 循环永不停止 🔗
-
----
 
 ## 🌐 联系我
 
@@ -132,4 +99,4 @@ while (1) {
 [![Muse Hub](https://img.shields.io/badge/Muse_Hub-musecode.pages.dev-2ea043?style=for-the-badge&logo=cloudflare&logoColor=white)](https://musecode.pages.dev/)
 [![Gridfall](https://img.shields.io/badge/Gridfall-play--gridfall.pages.dev-f1c40f?style=for-the-badge&logo=githubpages&logoColor=black)](https://play-gridfall.pages.dev/)
 
-觉得哪个项目好用，欢迎 ⭐ [Star](https://github.com/WRM-FW?tab=repositories)；有想法或踩了坑，请开 [Issue](https://github.com/WRM-FW) —— 中文留言完全没问题。
+觉得哪个项目好用，欢迎 ⭐ [Star](https://github.com/WRM-FW?tab=repositories)；有想法或踩了坑，请开 [Issue](https://github.com/WRM-FW)
