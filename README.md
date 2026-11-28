@@ -21,8 +21,7 @@
 
 - 🧠 **系统化思考者** —— 逻辑严谨、结构导向，喜欢把复杂问题拆成可落地的系统
 - ☁️ **部署常用** —— [Supabase](https://supabase.com/) · [GitHub Pages](https://pages.github.com/) · [Cloudflare Pages](https://pages.cloudflare.com/) · [Git](https://git-scm.com/) · [PowerShell 7](https://learn.microsoft.com/powershell/)
-- 🏎️ **[F1](https://www.formula1.com/) 长期深度兴趣** —— 支持 [Mercedes-AMG Petronas](https://www.mercedesamgf1.com/)，关注 [Lewis Hamilton](https://www.formula1.com/en/drivers/lewis-hamilton) 与 [Kimi Antonelli](https://www.formula1.com/en/drivers/kimi-antonelli)，看遥测、策略与积分
-- 🧠 **自学 [心理学](https://en.wikipedia.org/wiki/Psychology)** —— 阅读偏心理学 / 社会学 / 人类学；📸 摄影偏街头 / 风光与人文纪录，修图用 [Lightroom Classic](https://www.adobe.com/products/photoshop-lightroom-classic.html) / [Photoshop](https://www.adobe.com/products/photoshop.html)
+- 🏎️ **F1** · 💗 **心理学** · 📷 **摄影** —— [Mercedes-AMG Petronas](https://www.mercedesamgf1.com/) 车队支持者 · 关注心理学、社会学等人文社科领域 · 偏好街头、风光与人文纪实摄影
 
 > “The best tools are the ones you build yourself.” —— 最好的工具，永远是自己造的那把。
 
@@ -86,7 +85,6 @@
 - ♟️ **Gridfall 平台化** —— 从棋盘二合一扩成多品类游戏大厅，联机走 [Supabase](https://supabase.com/) 免费版后端
 - 🧠 **Skills 蒸馏** —— [distill-skills](https://github.com/WRM-FW/distill-skills) 持续沉淀：心理学、力量训练、逻辑与人物语料，开箱即用的个人外脑
 - 🌐 **开源协作** —— [flip-for-x](https://github.com/alchaincyf/flip-for-x/pull/2) 等上游审阅；[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) 简中审校按批推进
-- 📖 **CET-4** —— 2026-12-12 笔试，备考中
 
 ---
 
