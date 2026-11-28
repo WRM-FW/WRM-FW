@@ -8,7 +8,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Python+%7C+JavaScript+%7C+C+%7C+HTML%2FCSS;Voca+%7C+Gridfall+%7C+distill-skills;Building+tools+I+actually+use;F1+%7C+Psychology+%7C+Photography)](https://github.com/WRM-FW)
 
-[![访客](https://komarev.com/ghpvc/?username=WRM-FW&style=flat-square&label=%E8%AE%BF%E5%AE%A2&color=2ea043)](https://github.com/WRM-FW)
 [![GitHub followers](https://img.shields.io/github/followers/WRM-FW?style=flat-square&label=Followers&color=2ea043&logo=github)](https://github.com/WRM-FW?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/WRM-FW?style=flat-square&label=Stars&color=f1c40f&logo=github)](https://github.com/WRM-FW?tab=repositories)
 [![Profile](https://img.shields.io/badge/GitHub-WRM--FW-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WRM-FW)
