@@ -2,7 +2,7 @@
 
 # 👋 你好，我是 [WRM-FW](https://github.com/WRM-FW)
 
-### 🔗 把想法一个仓库一个仓库地落地
+### “The best tools are the ones you build yourself.” —— 最好的工具，永远是自己造的那把。
 
 *Builder · Vibe Coding — one repo at a time*
 
@@ -23,14 +23,11 @@
 - ☁️ **部署常用** —— [Supabase](https://supabase.com/) · [GitHub Pages](https://pages.github.com/) · [Cloudflare Pages](https://pages.cloudflare.com/) · [Git](https://git-scm.com/) · [PowerShell 7](https://learn.microsoft.com/powershell/)
 - 🏎️ **F1** · 💗 **心理学** · 📷 **摄影** —— [Mercedes-AMG Petronas](https://www.mercedesamgf1.com/) 车队支持者 · 关注心理学、社会学等人文社科领域 · 偏好街头、风光与人文纪实摄影
 
-> “The best tools are the ones you build yourself.” —— 最好的工具，永远是自己造的那把。
 
 ---
 
 ## 🚀 精选项目
 
-> 🔥 当前主推：[Voca](https://github.com/WRM-FW/voca)（离线背单词）· [Gridfall](https://github.com/WRM-FW/Gridfall)（在线游戏大厅）· [distill-skills](https://github.com/WRM-FW/distill-skills)（个人外脑 Skills）
->
 > 🆕 最近动态：[flip-for-x PR #2](https://github.com/alchaincyf/flip-for-x/pull/2) 已提交上游 · [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) 简中审校 [PR #1727](https://github.com/anefzaoui/misterdownloadmanager/pull/1727) 已合并
 
 |  |  |
