@@ -16,6 +16,7 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 
 | Project | Description |
 | --- | --- |
+| [Nexora](https://github.com/WRM-FW/Nexora) | A Chromium extension for web page translation, media sniffing and downloads, video speed control and frame capture, and element hiding. |
 | [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A collection of browser-based board, puzzle, and casual games. |
 | [Voca](https://github.com/WRM-FW/voca) | An offline vocabulary learning app with spaced repetition and customizable study plans. |
 | [distill-skills](https://github.com/WRM-FW/distill-skills) | A collection of Agent Skills distilled from books, courses, and professional resources. |
@@ -23,7 +24,7 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 
 ### Open Source
 
-- [flip-for-x](https://github.com/alchaincyf/flip-for-x) — [PR #2](https://github.com/alchaincyf/flip-for-x/pull/2)
+- [flip-for-x](https://github.com/alchaincyf/flip-for-x) — [PR #6](https://github.com/alchaincyf/flip-for-x/pull/6)
 - [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) — [PR #1727](https://github.com/anefzaoui/misterdownloadmanager/pull/1727)
 
 ### Tech
