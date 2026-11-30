@@ -18,9 +18,9 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 | --- | --- |
 | [Nexora](https://github.com/WRM-FW/Nexora) | A Chromium extension for web page translation, media sniffing and downloads, video speed control and frame capture, and element hiding. |
 | [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A collection of browser-based board, puzzle, and casual games. |
-| [Voca](https://github.com/WRM-FW/voca) | An offline vocabulary learning app with spaced repetition and customizable study plans. |
-| [distill-skills](https://github.com/WRM-FW/distill-skills) | A collection of Agent Skills distilled from books, courses, and professional resources. |
-| [muse-invite-hub](https://github.com/WRM-FW/muse-invite-hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing Muse invitation codes. |
+| [VOCA](https://github.com/WRM-FW/VOCA) | An offline vocabulary learning app with spaced repetition and customizable study plans. |
+| [Distill-Skills](https://github.com/WRM-FW/Distill-Skills) | A collection of Agent Skills distilled from books, courses, and professional resources. |
+| [Muse-Invite-Hub](https://github.com/WRM-FW/Muse-Invite-Hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing Muse invitation codes. |
 
 ### Open Source
 
