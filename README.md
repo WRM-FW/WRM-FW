@@ -2,7 +2,7 @@
 
 > “The best tools are the ones you build yourself.”
 
-[简体中文](README.zh-CN.md)
+[Chinese](README.zh-CN.md)
 
 Builder · Developer · Open Source
 
