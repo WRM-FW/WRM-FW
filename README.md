@@ -6,7 +6,6 @@ Builder · Developer · Open Source
 
 Turning ideas into useful tools and exploring the principles behind technology.
 
-[![WRM-FW's GitHub stats](https://gitshine.com/card/WRM-FW)](https://gitshine.com/stats/WRM-FW)
 [![WRM-FW's GitHub rank](https://gitshine.com/card/WRM-FW?layout=rank)](https://gitshine.com/rank/WRM-FW)
 
 ### Interests
