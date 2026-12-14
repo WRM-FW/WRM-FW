@@ -2,7 +2,7 @@
 
 > 「最高のツールは、自分の手で作り上げるもの。」
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[🇺🇸 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · [🇨🇳 繁體中文](README.zh-TW.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇧🇷 Português (Brasil)](README.pt-BR.md)
 
 個人開発者 · オープンソースプロジェクト開発者
 
