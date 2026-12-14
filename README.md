@@ -23,10 +23,12 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 | [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A static collection of 14 board, puzzle, arcade and card game modes, including real-time multiplayer for selected games. |
 | [Muse-Invite-Hub](https://github.com/WRM-FW/Muse-Invite-Hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing and managing Muse invitation codes, built with Supabase and Cloudflare Pages. |
 
-### Open Source
+### Focus Areas
 
-- [flip-for-x](https://github.com/alchaincyf/flip-for-x) — [PR #6](https://github.com/alchaincyf/flip-for-x/pull/6)
-- [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) — [PR #1727](https://github.com/anefzaoui/misterdownloadmanager/pull/1727)
+- **AI & Agent Infrastructure** — MCP servers, AI agent integrations and workflow automation.
+- **Web Development** — Browser extensions, interactive web applications and frontend engineering.
+- **Data & Visualization** — Structured data processing, interactive visualization and information systems.
+- **Self-hosted Services** — Cloudflare Workers, Supabase and serverless application architecture.
 
 ### Tech
 
