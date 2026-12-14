@@ -18,11 +18,14 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 
 | Project | Description |
 | --- | --- |
-| [Nexora](https://github.com/WRM-FW/Nexora) | A Chromium extension for web page translation, media sniffing and downloads, video speed control and frame capture, and element hiding. |
-| [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A collection of browser-based board, puzzle, and casual games. |
-| [VOCA](https://github.com/WRM-FW/VOCA) | An offline vocabulary learning app with spaced repetition and customizable study plans. |
-| [Distill-Skills](https://github.com/WRM-FW/Distill-Skills) | A collection of Agent Skills distilled from books, courses, and professional resources. |
-| [Muse-Invite-Hub](https://github.com/WRM-FW/Muse-Invite-Hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing Muse invitation codes. |
+| [Bili2Pod](https://github.com/WRM-FW/Bili2Pod) | A self-hosted Bilibili-to-RSS podcast service, using Cloudflare Workers, D1 and R2, with GitHub Actions sync and a cloud MCP server for AI-agent control. |
+| [Apex-Atlas](https://github.com/WRM-FW/Apex-Atlas) · [Live](https://apexatlas.pages.dev/) | An interactive F1 circuit guide with track maps, corner-by-corner explanations, sector comparisons and 2026/2027 season data. |
+| [Nexora](https://github.com/WRM-FW/Nexora) | A Chromium extension for page translation, media detection and downloads, video controls, frame capture and element hiding. |
+| [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A static collection of 14 board, puzzle, arcade and card game modes, including real-time multiplayer for selected games. |
+| [VOCA](https://github.com/WRM-FW/VOCA) | An offline vocabulary learning app with spaced repetition, a local dictionary and a portable Windows desktop edition. |
+| [Distill-Skills](https://github.com/WRM-FW/Distill-Skills) | A curated collection of Agent Skills distilled from books, courses, tools and source materials. |
+| [Planora](https://github.com/WRM-FW/Planora) | A lightweight daily planner with a portable Windows edition, local JSON storage, sticky notes and calendar subscriptions. |
+| [Muse-Invite-Hub](https://github.com/WRM-FW/Muse-Invite-Hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing and managing Muse invitation codes, built with Supabase and Cloudflare Pages. |
 
 ### Open Source
 
@@ -31,7 +34,7 @@ A supporter of Mercedes-AMG Petronas, with an interest in the social sciences an
 
 ### Tech
 
-Python · JavaScript · C · HTML · CSS · Supabase · Git · Cloudflare
+TypeScript · JavaScript · Python · C · React · Tailwind CSS · Supabase · Cloudflare Workers · D1 · R2 · GitHub Actions · MCP
 
 ### Links
 
