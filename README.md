@@ -16,14 +16,6 @@ F1 · Psychology · Sociology · Photography
 
 A supporter of Mercedes-AMG Petronas, with an interest in the social sciences and street, landscape, and documentary photography.
 
-### Projects
-
-| Project | Description |
-| --- | --- |
-| [Bili2Pod](https://github.com/WRM-FW/Bili2Pod) | A self-hosted Bilibili-to-RSS podcast service, using Cloudflare Workers, D1 and R2, with GitHub Actions sync and a cloud MCP server for AI-agent control. |
-| [Apex-Atlas](https://github.com/WRM-FW/Apex-Atlas) · [Live](https://apexatlas.pages.dev/) | An interactive F1 circuit guide with track maps, corner-by-corner explanations, sector comparisons and 2026/2027 season data. |
-| [Gridfall](https://github.com/WRM-FW/Gridfall) · [Live](https://play-gridfall.pages.dev/) | A static collection of 14 board, puzzle, arcade and card game modes, including real-time multiplayer for selected games. |
-| [Muse-Invite-Hub](https://github.com/WRM-FW/Muse-Invite-Hub) · [Live](https://musecode.pages.dev/) | A community hub for sharing and managing Muse invitation codes, built with Supabase and Cloudflare Pages. |
 
 ### Focus Areas
 
